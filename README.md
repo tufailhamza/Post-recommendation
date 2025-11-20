@@ -1,4 +1,4 @@
-# Ariadne Recommendation Service
+# Recommendation Service
 
 A FastAPI microservice that provides intelligent recommendations for clinicians and posts using OpenAI embeddings for semantic matching.
 
